@@ -127,6 +127,7 @@ footer .sig{margin-right:auto;font-weight:900;color:#fff;font-size:20px}
     <a class="l" href="#about">About</a>
     <a class="l" href="#resume">Resume</a>
     <a class="l" href="#summits">Accomplishments</a>
+    <a class="l" href="#goals">Goals</a>
     <a class="l" href="#bucket">Bucket list</a>
   </div>
 </nav>
@@ -134,7 +135,7 @@ footer .sig{margin-right:auto;font-weight:900;color:#fff;font-size:20px}
 <header class="hero" id="top">
   <div class="wrap">
     <h1>Hi, I'm CJ.</h1>
-    <p class="role">Product &amp; project manager in Utah who builds things, plans things, and goes hiking in the Uintas.</p>
+    <p class="role">Implementation-minded project and product manager in Utah. I onboard users, automate workflows and build with AI.</p>
     <div class="cta">
       <a class="btn solid" href="#resume">See my resume</a>
       <a class="btn" href="https://www.linkedin.com/in/workwith-cj/">LinkedIn</a>
@@ -174,7 +175,7 @@ footer .sig{margin-right:auto;font-weight:900;color:#fff;font-size:20px}
         <dt>Based in</dt><dd>Utah</dd>
         <dt>Now</dt><dd>Technical intern &amp; acting PM</dd>
         <dt>Degree</dt><dd>B.S. Business Management, UVU</dd>
-        <dt>Toolkit</dt><dd>Figma, Jira, Excel, dashboards</dd>
+        <dt>Toolkit</dt><dd>Claude, Figma, Jira, Excel, dashboards</dd>
         <dt>Happy place</dt><dd>The Uinta Mountains</dd>
         <dt>Email</dt><dd><a href="mailto:carson5king@gmail.com">carson5king@gmail.com</a></dd>
       </dl>
@@ -215,6 +216,18 @@ footer .sig{margin-right:auto;font-weight:900;color:#fff;font-size:20px}
   </div>
 </section>
 
+<section class="band" id="goals" style="padding-top:0">
+  <div class="wrap">
+    <h2>Career goals</h2>
+    <p class="lede">Where I'm aiming next.</p>
+    <div class="grid">
+      <article class="card"><div><span class="yr">Where</span><h3>Build my career in Utah</h3><p>I'm looking for project and product management roles with Utah organizations, where I can keep growing alongside the state's tech and business community.</p></div></article>
+      <article class="card"><div><span class="yr">Next 1 to 2 years</span><h3>Lead as a full-time project or product manager</h3><p>Build on my acting PM experience to own cross-department projects from kickoff to delivery.</p></div></article>
+      <article class="card"><div><span class="yr">Skills to grow</span><h3>Go deeper on data and AI automation</h3><p>Ship more dashboards, workflow automations and AI agents that save teams real time.</p></div></article>
+    </div>
+  </div>
+</section>
+
 <section class="band bucket" id="bucket">
   <div class="wrap">
     <h2>Peaks still ahead</h2>
@@ -243,8 +256,8 @@ footer .sig{margin-right:auto;font-weight:900;color:#fff;font-size:20px}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const jobs=[
-  {now:true,title:'Technical Intern',org:'The Church of Jesus Christ of Latter-day Saints · Riverton, UT',when:'Apr 2026 – Present',pts:[
-    'Acting as project manager for my team since September 2026',
+  {now:true,title:'Technical Intern / Acting Project Manager',org:'The Church of Jesus Christ of Latter-day Saints · Riverton, UT',when:'Apr 2026 – Present',pts:[
+    'Acting project manager since September 2026, coordinating multiple concurrent projects and stakeholders across departments',
     'Automated recurring data workflows and reporting, cutting manual data entry and improving accuracy',
     'Drafted and processed data sharing agreements so data moves between departments compliantly',
     'Built and maintain dashboards that give leadership real-time visibility into key metrics']},
@@ -256,9 +269,10 @@ const jobs=[
     'Coordinated product milestones, sprint reviews and customer discovery interviews for a budgeting app',
     'Ran market research and user testing, turning findings into design pivots with our developer',
     'Onboarded users and taught them features that raised awareness of their spending habits']},
-  {title:'Assistant Coordinator',org:'FSY',when:'2022 – 2024',pts:[
+  {title:'Assistant Coordinator / Counselor',org:'FSY',when:'May 2022 – Aug 2024',pts:[
     'Led logistics for events serving 500+ youth participants weekly',
-    'Organized 5 teams and trained and mentored 48 staff']},
+    'Organized 5 teams and trained and mentored 48 staff',
+    'Mentored and trained counselors to deliver a strong experience for youth participants']},
   {title:'Event Planner',org:'UVU Entrepreneurship Institute',when:'Aug 2022 – Apr 2024',pts:[
     'Planned and scheduled the Institute’s events and workshops: rooms, food, follow-up, and liaison between departments']},
   {title:'Employee',org:'Event Masters: Design and Decor',when:'2015 – 2018',pts:[
@@ -266,7 +280,7 @@ const jobs=[
 ];
 document.getElementById('jobs').innerHTML=jobs.map(j=>`<li class="${j.now?'now':''}"><span class="when">${esc(j.when)}</span><h3>${esc(j.title)}</h3><div class="org">${esc(j.org)}</div><ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></li>`).join('');
 
-const skills=[['Proficient',['Figma','Jira','Stakeholder communication']],['Moderate',['A/B testing','Quant & qual research','Microsoft Excel']],['Growing',['Event planning','Program management','Project planning']]];
+const skills=[['Proficient',['Figma','Jira','Customer & stakeholder communication']],['Moderate',['A/B testing','Quant & qual research','Microsoft Excel','Dashboards','Workflow automation']],['AI',['Claude','LLM tools','Agent configuration','Prompt design']],['Growing',['Event planning','Program management','Project planning']]];
 document.getElementById('skills').innerHTML=skills.map(([k,v])=>`<div class="skill"><b>${esc(k)}</b><div class="chips">${v.map(s=>`<span>${esc(s)}</span>`).join('')}</div></div>`).join('');
 
 const vol=[['Elders Quorum President','Apr 2025 – Dec 2025','Learned what young adults needed and built lessons and resources around it, working with local leaders on recovery, finances, employment and spiritual wellness.'],
@@ -284,10 +298,10 @@ const icons={
 };
 const wins=[
   ['eagle','Eagle Scout','2015','Earned Scouting’s highest rank after four years with the Boy Scouts of America.'],
-  ['medal','National silver medalist','SkillsUSA','Took silver at nationals in the SkillsUSA business pitch competition.'],
+  ['medal','National silver medalist','2024','Took silver at nationals in the SkillsUSA business pitch competition.'],
   ['house','Two years of service in Houston','2018 – 2020','Served a full-time mission, including hurricane recovery work.'],
   ['app','Built my own budgeting app','LemonWood','Designed and built LemonWood, an Android budgeting app with its own server.'],
-  ['server','Run my own home server','Homelab','Self-host a media server and a local AI assistant I set up from scratch.'],
+  ['server','Self-hosted AI assistant','Ongoing','Built and run a local AI assistant on a home Ubuntu server (Ollama LLMs, OpenClaw, Telegram bot), configuring and troubleshooting AI agents hands-on. The same server also hosts my media library.'],
   ['pan','Chicken World Recipes','Side project','Cooking chicken dishes from around the world and sharing them at chickenworldrecipes.com.'],
   ['boot','Uinta Mountains regular','Always','Hiking the Uintas is my favorite way to spend a free day.']
 ];
